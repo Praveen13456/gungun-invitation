@@ -402,7 +402,7 @@ body {
     max-width: 690px;
     margin: 30px auto 40px;
     text-align: justify;
-    color: #593b32;
+    color: black;
     font-size: 19px;
     line-height: 2.2;
 }
@@ -468,8 +468,8 @@ body {
 }
 
 .occasion-box p {
-    font-size: 15px;
-    color: #755342;
+    font-size: 18px;
+    color:black;
 }
 
 /* =====================================
@@ -531,8 +531,8 @@ body {
 }
 
 .program-details p {
-    font-size: 16px;
-    color: #65483c;
+    font-size: 18px;
+    color: black;
     line-height: 1.8;
 }
 
@@ -775,8 +775,8 @@ body {
 
 @media (max-width: 600px) {
     .ganesh-image {
-        width: 750px;
-        height: 650px;
+        width: 450px;
+        height: 500px;
     }
 }
 
