@@ -269,13 +269,69 @@ body {
 
 /* =====================================
    GANESHA AND HANUMAN IMAGES
+   ORDER:
+   1. OM GANESHAYE NAMAH
+   2. GANESHA IMAGE
+   3. JAI SHREE RAM
+   4. HANUMAN IMAGE
 ===================================== */
 
 .ganesh-section {
     position: relative;
-    padding: 5px 0 0;
+    padding: 0;
     margin: 0;
 }
+
+/* Both containers */
+
+.ganesh-container,
+.hanuman-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    gap: 0;
+    padding: 0;
+    margin: 0 auto;
+}
+
+/* Mantras */
+
+.ganesh-mantra,
+.hanuman-mantra {
+    display: block;
+    width: 100%;
+    text-align: center;
+    color: #8b0000;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.2;
+    padding: 0;
+    margin: 0;
+}
+
+/* Images */
+
+.ganesh-image,
+.hanuman-image {
+    display: block;
+    width: 750px;
+    height: 650px;
+    max-width: 100%;
+    object-fit: contain;
+    padding: 0;
+    margin: 0 auto;
+}
+
+/* Reduce gap between Ganesh and Hanuman sections */
+
+.hanuman-container {
+    margin-top: -80px;
+}
+
+/* Old CSS Ganesh artwork */
 
 .ganesh-aura {
     position: absolute;
@@ -310,72 +366,6 @@ body {
         opacity: 1;
         transform: translateY(0);
     }
-}
-
-/* Ganesh image container */
-
-.ganesh-container {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    gap: 0;
-    margin: 0;
-    padding: 0;
-}
-
-.ganesh-image {
-    display: block;
-    width: 750px;
-    height: 650px;
-    max-width: 100%;
-    object-fit: contain;
-    margin: 0;
-    padding: 0;
-}
-
-.ganesh-mantra {
-    color: var(--maroon);
-    font-size: 21px;
-    font-weight: 700;
-    margin: 0;
-    padding: 0;
-    line-height: 1.2;
-}
-
-/* Hanuman image container */
-
-.hanuman-container {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    text-align: center;
-    gap: 0;
-    margin: -10px auto 0;
-    padding: 0;
-}
-
-.hanuman-image {
-    display: block;
-    width: 750px;
-    height: 650px;
-    max-width: 100%;
-    object-fit: contain;
-    margin: 0;
-    padding: 0;
-}
-
-.hanuman-mantra {
-    text-align: center;
-    color: #8b0000;
-    font-size: 20px;
-    font-weight: bold;
-    margin: 0;
-    padding: 0;
-    line-height: 1.2;
 }
 
 /* =====================================
@@ -742,24 +732,17 @@ body {
         width: 225px;
     }
 
-    .ganesh-image {
-        width: 300px;
-        height: 300px;
-    }
-
+    .ganesh-image,
     .hanuman-image {
         width: 300px;
         height: 300px;
     }
 
     .hanuman-container {
-        margin-top: -5px;
+        margin-top: -35px;
     }
 
-    .ganesh-mantra {
-        font-size: 19px;
-    }
-
+    .ganesh-mantra,
     .hanuman-mantra {
         font-size: 18px;
     }
