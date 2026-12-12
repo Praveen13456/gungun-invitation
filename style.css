@@ -268,12 +268,13 @@ body {
 }
 
 /* =====================================
-   GANESHA
+   GANESHA AND HANUMAN IMAGES
 ===================================== */
 
 .ganesh-section {
     position: relative;
-    padding: 15px 0 30px;
+    padding: 5px 0 0;
+    margin: 0;
 }
 
 .ganesh-aura {
@@ -311,11 +312,70 @@ body {
     }
 }
 
+/* Ganesh image container */
+
+.ganesh-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.ganesh-image {
+    display: block;
+    width: 750px;
+    height: 650px;
+    max-width: 100%;
+    object-fit: contain;
+    margin: 0;
+    padding: 0;
+}
+
 .ganesh-mantra {
     color: var(--maroon);
     font-size: 21px;
     font-weight: 700;
     margin: 0;
+    padding: 0;
+    line-height: 1.2;
+}
+
+/* Hanuman image container */
+
+.hanuman-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+    gap: 0;
+    margin: -10px auto 0;
+    padding: 0;
+}
+
+.hanuman-image {
+    display: block;
+    width: 750px;
+    height: 650px;
+    max-width: 100%;
+    object-fit: contain;
+    margin: 0;
+    padding: 0;
+}
+
+.hanuman-mantra {
+    text-align: center;
+    color: #8b0000;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
 }
 
 /* =====================================
@@ -445,7 +505,7 @@ body {
 .occasion-box {
     padding: 25px 12px;
     background: linear-gradient(145deg, #ffcbcb, #f5e1d6);
-    border: 1px solid#8d021f;
+    border: 1px solid #8d021f;
     border-radius: 5px;
 }
 
@@ -469,7 +529,7 @@ body {
 
 .occasion-box p {
     font-size: 18px;
-    color:black;
+    color: black;
 }
 
 /* =====================================
@@ -682,6 +742,28 @@ body {
         width: 225px;
     }
 
+    .ganesh-image {
+        width: 300px;
+        height: 300px;
+    }
+
+    .hanuman-image {
+        width: 300px;
+        height: 300px;
+    }
+
+    .hanuman-container {
+        margin-top: -5px;
+    }
+
+    .ganesh-mantra {
+        font-size: 19px;
+    }
+
+    .hanuman-mantra {
+        font-size: 18px;
+    }
+
     .message-section {
         font-size: 16px;
         line-height: 2.1;
@@ -749,6 +831,10 @@ body {
     }
 }
 
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
@@ -756,63 +842,5 @@ body {
         animation-duration: 0.01ms !important;
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
-    }
-}
-.ganesh-container {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    gap: 3px;
-    margin: 0 auto;
-}
-
-.ganesh-image {
-    width: 750px;
-    height: 650px;
-    object-fit: contain;
-    display: block;
-}
-
-@media (max-width: 600px) {
-    .ganesh-image {
-        width: 450px;
-        height: 500px;
-    }
-}
-
-.hanuman-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    text-align: center;
-    gap: 3px;
-    margin: 0 auto;
-}
-
-
-.hanuman-image {
-    display: block;
-    width: 750px;
-    height: 650px;
-    object-fit: contain;
-    margin: 0 auto;
-}
-
-.hanuman-mantra {
-    text-align: center;
-    color: #8b0000;
-    font-size: 20px;
-    font-weight: bold;
-    margin: 0;
-    padding: 0;
-}
-
-@media (max-width: 600px) {
-    .hanuman-image {
-        width: 300px;
-        height: 300px;
     }
 }
