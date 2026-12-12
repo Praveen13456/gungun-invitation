@@ -246,7 +246,7 @@ body {
     padding: 35px 55px;
     position: relative;
     text-align: center;
-    background: rgba(255, 251, 242, .97);
+    background: #ffcbcb;
     border: 2px solid var(--gold);
     outline: 4px double #d6b66e;
     outline-offset: 7px;
@@ -444,8 +444,8 @@ body {
 
 .occasion-box {
     padding: 25px 12px;
-    background: linear-gradient(145deg, #fff8e9, #f4e8d2);
-    border: 1px solid #d7b66e;
+    background: linear-gradient(145deg, #ffcbcb, #f5e1d6);
+    border: 1px solid#8d021f;
     border-radius: 5px;
 }
 
@@ -501,8 +501,8 @@ body {
 
 .program-card {
     padding: 15px 25px;
-    border: 1px solid #d9bd82;
-    background: #fff8ea;
+    border: 1px solid #8d021f;
+    background: #ffcbcb;
     text-align: left;
 }
 
@@ -543,8 +543,8 @@ body {
 .location-section {
     padding: 35px 15px;
     margin: 40px 0;
-    border: 1px solid #d5b46e;
-    background: linear-gradient(145deg, #f9efd9, #fffaf0);
+    border: 1px solid #8d021f;
+    background: linear-gradient(145deg, #ffcbcb);
 }
 
 .location-pin {
@@ -775,6 +775,29 @@ body {
 
 @media (max-width: 600px) {
     .ganesh-image {
+        width: 750px;
+        height: 650px;
+    }
+}
+
+.hanuman-image {
+    display: block;
+    width: 750px;
+    height: 650px;
+    object-fit: contain;
+    margin: 20px auto 5px;
+}
+
+.hanuman-mantra {
+    text-align: center;
+    color: #8b0000;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+@media (max-width: 600px) {
+    .hanuman-image {
         width: 450px;
         height: 500px;
     }
