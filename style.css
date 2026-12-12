@@ -780,6 +780,16 @@ body {
     }
 }
 
+.hanuman-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+    margin: 20px auto;
+}
+
+
 .hanuman-image {
     display: block;
     width: 750px;
